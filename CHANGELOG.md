@@ -7,6 +7,12 @@
 
 This project follows [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## v0.1.19 - 2026-12-15
+
+* Improvements
+  * Add a `:random` Nerves logo scheme that picks a different color scheme on
+    each run
+
 ## v0.1.18 - 2026-10-29
 
 * Improvements
