@@ -11,7 +11,7 @@ defmodule NervesMOTD.MixProject do
     [
       app: :nerves_motd,
       version: @version,
-      elixir: "~> 1.15",
+      elixir: "~> 1.17",
       docs: docs(),
       description: description(),
       package: package(),
