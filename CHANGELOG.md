@@ -7,6 +7,16 @@
 
 This project follows [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## v0.1.20 - 2026-12-27
+
+This release requires Elixir 1.17 or later. CI now tests on Erlang/OTP 27
+and later.
+
+* Bug fixes
+  * Fix `mix igniter.install nerves_motd` to create `iex.exs` if it is missing
+    and avoid adding a duplicate `NervesMOTD.print` call. Leave files with
+    syntax errors untouched and reject paths outside the project.
+
 ## v0.1.19 - 2026-12-15
 
 * Improvements

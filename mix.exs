@@ -4,7 +4,7 @@
 defmodule NervesMOTD.MixProject do
   use Mix.Project
 
-  @version "0.1.19"
+  @version "0.1.20"
   @source_url "https://github.com/nerves-project/nerves_motd"
 
   def project do
