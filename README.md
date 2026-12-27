@@ -4,6 +4,7 @@
   SPDX-FileCopyrightText: 2023 Jon Carstens
   SPDX-License-Identifier: CC-BY-4.0
 -->
+
 # nerves_motd
 
 [![Hex version](https://img.shields.io/hexpm/v/nerves_motd.svg "Hex version")](https://hex.pm/packages/nerves_motd)
@@ -45,10 +46,11 @@ To have `NervesMOTD` print automatically when first accessing a device, add
 
 `NervesMOTD.print/1` supports a few options for customizing the base layout:
 
-* `:logo` - Change the logo displayed. Defaults to the Nerves logo. Set to `""`
-  to prevent any logo from being displayed
-* `:nerves_logo_scheme` - Defaults to `:daily`. Set to `:nerves` for the normal blue
-* `:extra_rows` - a list of custom rows or a callback for returning rows to be
+- `:logo` - Change the logo displayed. Defaults to the Nerves logo. Set to `""` to
+  prevent any logo from being displayed
+- `:nerves_logo_scheme` - Defaults to `:daily`. Set to `:nerves` for the normal
+  blue
+- `:extra_rows` - a list of custom rows or a callback for returning rows to be
   appended to the end of the layout. The callback can be a 0-arity function
   reference or MFArgs tuple.
 
@@ -88,17 +90,18 @@ mix igniter.install nerves_motd
 ```
 
 This adds the dependency and appends `NervesMOTD.print()` to
-`rootfs_overlay/etc/iex.exs`, creating the file if needed. Nothing is changed
-if the file already calls `NervesMOTD.print/1`. Options:
+`rootfs_overlay/etc/iex.exs`, creating the file if needed. Nothing is changed if
+the file already calls `NervesMOTD.print/1`. Options:
 
-* `--file` or `-f` - path to the `iex.exs` file to update. Defaults to
-  `rootfs_overlay/etc/iex.exs`
+- `--file` or `-f` - path to the `iex.exs` file to update. Defaults to `rootfs_overlay/etc/iex.exs`
 
-For details, see [API reference](https://nerves-motd.hexdocs.pm/api-reference.html).
+For details, see [API
+reference](https://nerves-motd.hexdocs.pm/api-reference.html).
 
 ## License
 
 All original source code in this project is licensed under Apache-2.0.
 
-Additionally, this project follows the [REUSE recommendations](https://reuse.software)
-and labels so that licensing and copyright are clear at the file level.
+Additionally, this project follows the [REUSE
+recommendations](https://reuse.software) and labels so that licensing and
+copyright are clear at the file level.
